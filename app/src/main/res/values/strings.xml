@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">youMovies</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_save">Save</string>
+    <string name="menu_search">Search</string>
+    <string name="menu_profile">Profile</string>
+
+    <string name="movie_poster">Movie poster</string>
+
+    <string name="back_button">Back</string>
+    <string name="title_detail">Movie Title</string>
+    <string name="year">2025</string>
+    <string name="imdb">IMDB</string>
+    <string name="summery">Summary</string>
+    <string name="summary_text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</string>
+    <string name="cast">Cast</string>
+    <string name="play_movie">Play Movie</string>
+    <string name="detail_image">Movie Poster</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="todo">TODO</string>
+    <string name="search_title">Popular in Search:</string>
+    <string name="nowplaying">NowPlaying</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="movie_title">Movie Title</string>
+    <string name="politics">POLITICS</string>
+    <string name="play">Play</string>
+    <string name="movie_titleSlider">Movie Title</string>
+    <string name="search_movies">Search Movies...</string>
+    <string name="movies">Movies</string>
+    <string name="tv_series">TV series</string>
+    <string name="cartoon">Cartoon</string>
+    <string name="anime">Anime</string>
+    <string name="live">Live</string>
+    <string name="romance">Romance</string>
+    <string name="trending">Top Rated</string>
+    <string name="myfilm">MyFilm</string>
+    <string name="ubaydullayev_jasurbek">ubaydullayev jasurbek</string>
+    <string name="profile">Profile</string>
+    <string name="save_movies">Save Movies...</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="change_password">Change Password</string>
+    <string name="notifications">Notifications</string>
+    <string name="privacy">Privacy</string>
+    <string name="log_out">Log Out</string>
+    <string name="application_version_1_1_12">Application version: 1.1.12</string>
+</resources>

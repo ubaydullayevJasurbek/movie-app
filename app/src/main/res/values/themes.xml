@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.YouMovies" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:statusBarColor">@android:color/background_dark</item>
+        <item name="android:navigationBarColor">@android:color/background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.YouMovies" parent="Base.Theme.YouMovies" />
+
+    <style name="SearchViewTheme" parent="ThemeOverlay.AppCompat.Light">
+        <!-- Qidiruv ikonkasi rangi -->
+        <item name="colorControlNormal">@color/gray</item>
+        <!-- Faol bo‘lganda ikonka rangi -->
+        <item name="colorControlActivated">@color/purple_500</item>
+        <!-- Placeholder matn rangi -->
+        <item name="android:textColorHint">@color/gray</item>
+    </style>
+
+    <style name="CircularImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="CircularImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

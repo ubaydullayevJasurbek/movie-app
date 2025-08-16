@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    tools:context=".ui.main.search.SearchScreen">
+
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/background_dark"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/text_search"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center|top"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/search_movies"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/searchView"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_margin="8dp"
+            android:background="@drawable/search_bg"
+            android:elevation="6dp"
+            android:outlineProvider="background"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:theme="@style/SearchViewTheme"
+            app:iconifiedByDefault="false"
+            app:queryHint="Search movies, actors..." />
+
+    </LinearLayout>
+
+   <androidx.core.widget.NestedScrollView
+       app:layout_constraintTop_toBottomOf="@+id/linearLayout"
+       app:layout_constraintBottom_toBottomOf="parent"
+       android:layout_width="match_parent"
+       android:layout_height="0dp">
+
+       <LinearLayout
+           android:orientation="vertical"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content">
+
+           <GridLayout
+               android:id="@+id/gridLayout"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="8dp"
+               android:alignmentMode="alignMargins"
+               android:columnCount="2"
+               android:padding="8dp"
+               android:useDefaultMargins="true"
+               app:layout_constraintEnd_toEndOf="parent"
+               app:layout_constraintStart_toStartOf="parent"
+               app:layout_constraintTop_toBottomOf="@id/linearLayout">
+
+               <LinearLayout
+                   android:layout_width="150dp"
+                   android:layout_height="60dp"
+                   android:layout_marginStart="24dp"
+                   android:background="@drawable/btn_grid"
+                   android:elevation="4dp"
+                   android:gravity="center"
+                   android:orientation="horizontal"
+                   android:paddingHorizontal="12dp">
+
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:text="@string/movies"
+                       android:textColor="@color/white"
+                       android:textSize="18sp"
+                       android:textStyle="bold" />
+
+                   <ImageView
+                       android:layout_width="30dp"
+                       android:layout_height="30dp"
+                       android:layout_marginStart="18dp"
+                       android:src="@drawable/movies_pic" />
+               </LinearLayout>
+
+               <LinearLayout
+                   android:layout_width="150dp"
+                   android:layout_height="60dp"
+                   android:layout_marginStart="24dp"
+                   android:background="@drawable/btn_grid"
+                   android:elevation="4dp"
+                   android:gravity="center"
+                   android:orientation="horizontal"
+                   android:paddingHorizontal="12dp">
+
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:text="@string/tv_series"
+                       android:textColor="@color/white"
+                       android:textSize="18sp"
+                       android:textStyle="bold" />
+
+                   <ImageView
+                       android:layout_width="30dp"
+                       android:layout_height="30dp"
+                       android:layout_marginStart="18dp"
+                       android:src="@drawable/tv_series_pic" />
+               </LinearLayout>
+
+               <LinearLayout
+                   android:layout_width="150dp"
+                   android:layout_height="60dp"
+                   android:layout_marginStart="24dp"
+                   android:background="@drawable/btn_grid"
+                   android:elevation="4dp"
+                   android:gravity="center"
+                   android:orientation="horizontal"
+                   android:paddingHorizontal="12dp">
+
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:text="@string/cartoon"
+                       android:textColor="@color/white"
+                       android:textSize="18sp"
+                       android:textStyle="bold" />
+
+                   <ImageView
+                       android:layout_width="30dp"
+                       android:layout_height="30dp"
+                       android:layout_marginStart="18dp"
+                       android:src="@drawable/cartoon_pic" />
+               </LinearLayout>
+
+               <LinearLayout
+                   android:layout_width="150dp"
+                   android:layout_height="60dp"
+                   android:layout_marginStart="24dp"
+                   android:background="@drawable/btn_grid"
+                   android:elevation="4dp"
+                   android:gravity="center"
+                   android:orientation="horizontal"
+                   android:paddingHorizontal="12dp">
+
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:text="@string/anime"
+                       android:textColor="@color/white"
+                       android:textSize="18sp"
+                       android:textStyle="bold" />
+
+                   <ImageView
+                       android:layout_width="30dp"
+                       android:layout_height="30dp"
+                       android:layout_marginStart="18dp"
+                       android:src="@drawable/anime_pic" />
+               </LinearLayout>
+
+               <LinearLayout
+                   android:layout_width="150dp"
+                   android:layout_height="60dp"
+                   android:layout_marginStart="24dp"
+                   android:background="@drawable/btn_grid"
+                   android:elevation="4dp"
+                   android:gravity="center"
+                   android:orientation="horizontal"
+                   android:paddingHorizontal="12dp">
+
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:text="@string/live"
+                       android:textColor="@color/white"
+                       android:textSize="18sp"
+                       android:textStyle="bold" />
+
+                   <ImageView
+                       android:layout_width="30dp"
+                       android:layout_height="30dp"
+                       android:layout_marginStart="42dp"
+                       android:src="@drawable/lice_pic" />
+               </LinearLayout>
+
+               <LinearLayout
+                   android:layout_width="150dp"
+                   android:layout_height="60dp"
+                   android:layout_marginStart="24dp"
+                   android:background="@drawable/btn_grid"
+                   android:elevation="4dp"
+                   android:gravity="center"
+                   android:orientation="horizontal"
+                   android:paddingHorizontal="12dp">
+
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:text="@string/romance"
+                       android:textColor="@color/white"
+                       android:textSize="18sp"
+                       android:textStyle="bold" />
+
+                   <ImageView
+                       android:layout_width="30dp"
+                       android:layout_height="30dp"
+                       android:layout_marginStart="18dp"
+                       android:src="@drawable/romance_pic" />
+               </LinearLayout>
+
+
+           </GridLayout>
+
+           <androidx.recyclerview.widget.RecyclerView
+               android:id="@+id/search_recyclerView"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               tools:listitem="@layout/item_parent_search_popular"
+               app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+               app:layout_constraintEnd_toEndOf="parent"
+               app:layout_constraintStart_toStartOf="parent"
+               app:layout_constraintTop_toBottomOf="@+id/gridLayout" />
+
+       </LinearLayout>
+
+   </androidx.core.widget.NestedScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

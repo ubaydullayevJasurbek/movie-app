@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="accent_pink">#D021A8</color>
+    <color name="play_button">#A78DF0</color>
+    <color name="text_white">#FFFFFF</color>
+    <!-- Asosiy fon rangi (Dark background) -->
+    <color name="background_dark">#121212</color>
+    <!-- Ikkinchi fon rangi (cardlar, itemlar) -->
+    <color name="surface_dark">#1F1F1F</color>
+    <!-- Asosiy matn rangi -->
+    <color name="text_primary">#FFFFFF</color>
+    <!-- Ikkinchi matn rangi -->
+    <color name="text_secondary">#B3B3B3</color>
+    <!-- Aksent rangi (masalan: Play button) -->
+    <color name="accent_red">#E50914</color>
+    <!-- Gradient uchun ranglar (ixtiyoriy) -->
+    <color name="gradient_start">#141E30</color>
+    <color name="gradient_end">#243B55</color>
+    <!-- Kul rang fonlar uchun border/shadow -->
+    <color name="border_gray">#2A2A2A</color>
+    <color name="shadow_black">#00000033</color>
+    <!-- Teal (ixtiyoriy alternativ aksent) -->
+    <color name="accent_teal">#00B4D8</color>
+    <!-- Tugmalar uchun oq yozuv -->
+    <color name="white">#FFFFFF</color>
+    <!-- Tinchroq sarg‘ish aksent -->
+    <color name="accent_gold">#F1C40F</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="purple_500">#6200EE</color>
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashScreen">
+
+    <fragment
+        android:id="@+id/splashScreen"
+        android:name="com.ubaydullayev.youmovies.ui.splash.SplashScreen"
+        android:label="screen_splash"
+        tools:layout="@layout/screen_splash" >
+        <action
+            android:id="@+id/action_splashScreen_to_mainScreen"
+            app:popUpToInclusive="true"
+            app:popUpTo="@id/splashScreen"
+            app:destination="@id/mainScreen" />
+    </fragment>
+    <fragment
+        android:id="@+id/mainScreen"
+        android:name="com.ubaydullayev.youmovies.ui.main.MainScreen"
+        android:label="screen_main"
+        tools:layout="@layout/screen_main" >
+        <action
+            android:id="@+id/action_mainScreen_to_homeScreen"
+            app:destination="@id/homeScreen" />
+        <action
+            android:id="@+id/action_mainScreen_to_saveScreen"
+            app:destination="@id/saveScreen" />
+        <action
+            android:id="@+id/action_mainScreen_to_searchScreen"
+            app:destination="@id/searchScreen" />
+        <action
+            android:id="@+id/action_mainScreen_to_profileScreen"
+            app:destination="@id/profileScreen" />
+        <action
+            android:id="@+id/action_mainScreen_to_detailScreen"
+            app:destination="@id/detailScreen" />
+        <action
+            android:id="@+id/action_homeScreen_to_detailScreen"
+            app:destination="@id/detailScreen" />
+    </fragment>
+    <fragment
+        android:id="@+id/homeScreen"
+        android:name="com.ubaydullayev.youmovies.ui.main.home.HomeScreen"
+        android:label="screen_home"
+        tools:layout="@layout/screen_home" />
+    <fragment
+        android:id="@+id/profileScreen"
+        android:name="com.ubaydullayev.youmovies.ui.main.profile.ProfileScreen"
+        android:label="screen_profile"
+        tools:layout="@layout/screen_profile" />
+    <fragment
+        android:id="@+id/saveScreen"
+        android:name="com.ubaydullayev.youmovies.ui.main.save.SaveScreen"
+        android:label="screen_save"
+        tools:layout="@layout/screen_save" />
+    <fragment
+        android:id="@+id/searchScreen"
+        android:name="com.ubaydullayev.youmovies.ui.main.search.SearchScreen"
+        android:label="screen_search"
+        tools:layout="@layout/screen_search" />
+    <fragment
+        android:id="@+id/detailScreen"
+        android:name="com.ubaydullayev.youmovies.ui.detail.DetailScreen"
+        android:label="screen_detail"
+        tools:layout="@layout/screen_detail" />
+</navigation>
